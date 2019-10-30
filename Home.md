@@ -7,7 +7,7 @@ To learn some new technology and apply the Makers Academy Engineering techniques
 ### Project Idea
 BorrowU app
 ### How will we meet project goals
-We will be using a new tech stack, python backend (Flask or aiohttp framework) React front end. We will use pytest to TDD our backend and Capybara/Jest. We have a trello board, we will stick to the suggested scrum pattern 2 day sprints and will have a team standup each morning and afternoon - we will pair daily and switch pairs each day.
+We will be using a new tech stack, python backend (Flask framework) React front end. We will use pytest to TDD our backend and Capybara/Jest. We have a trello board, we will stick to the suggested scrum pattern 2 day sprints and will have a team standup each morning and afternoon - we will pair daily and switch pairs each day.
 ### Our mvp 
 To provide pages (using full new tech stack) to sign up, log in and view items that can be borrowed.
 ### The final product 
