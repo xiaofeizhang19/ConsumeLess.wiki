@@ -1,4 +1,4 @@
-# Welcome to BorrowU the amazing new app brought to you by team 2tight2buy.
+# Welcome to ConsumeLess the amazing new app brought to you by team 2tight2buy.
 
 Our mission is to create an app to encourage reuse of little used items in order to reduce consumption and help our users to reduce their carbon footprint and SAVE THE PLANET!!!!
 
