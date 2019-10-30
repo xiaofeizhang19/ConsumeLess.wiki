@@ -2,7 +2,7 @@
 
 ## Day 1
 
-We spent Day 1 choosing our app and technology stack, defining our idea, researching and creating wireframes
+We spent Day 1 choosing our app and technology stack, defining our idea, researching and creating wireframes - to be added here.....
 
 ## Day 2
 
